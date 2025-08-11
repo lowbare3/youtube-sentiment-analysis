@@ -1,0 +1,8 @@
+Flask
+pandas
+plotly
+google-api-python-client
+google-auth-oauthlib
+google-auth
+nltk
+pymongo
